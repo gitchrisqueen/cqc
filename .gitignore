@@ -13,3 +13,6 @@ htmlcov/
 
 # local state written by `cqc call human_gate`
 .cqc/
+
+# Claude Code worktrees (subagent and --worktree checkouts): local only, never tracked.
+.claude/worktrees/
